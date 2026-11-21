@@ -31,6 +31,12 @@
       "blurb": { "sv": "Central inloggning, behörigheter och full revisionslogg.", "en": "Central sign-in, permissions and a full audit log." },
       "features": { "sv": ["Single sign-on", "Roller & behörigheter", "Revisionslogg", "Hemlighetshantering"], "en": ["Single sign-on", "Roles & permissions", "Audit log", "Secrets management"] }
     },
+    "screens": {
+      "id": "screens", "name": "Screens", "hue": 330, "mono": "Sc", "icon": "",
+      "tag": { "sv": "Informationsskärmar", "en": "Digital signage" },
+      "blurb": { "sv": "Informationsskärmar som sköter sig själva – allt läggs upp från mobilen.", "en": "Information screens that run themselves – everything is posted from your phone." },
+      "features": { "sv": ["Välkomna besökare", "Anslag med QR-kod", "Viktigt meddelande nu", "Layouter och schema"], "en": ["Welcome visitors", "Notices with QR codes", "Urgent message now", "Layouts and schedules"] }
+    },
     "simple-task-manager": {
       "id": "tasks", "name": "Task Manager", "hue": 30, "mono": "Tm", "icon": "icons/tasks.png",
       "tag": { "sv": "Uppgiftshantering", "en": "Task management" },
