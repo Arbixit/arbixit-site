@@ -17,6 +17,11 @@
       "url": "https://task.arbixit.se"
     },
     {
+      "name": "screens",
+      "status": "prod",
+      "url": "https://screens.arbixit.se"
+    },
+    {
       "name": "fineprint",
       "status": "stage"
     },
