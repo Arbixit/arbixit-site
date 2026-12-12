@@ -13,6 +13,7 @@ och behörighetsavtalet samt mandatmodell v1 (godkänd 2026-07-20).
 
 ## Läge just nu
 
+- **Fristående undersida `/plantpulse/` (2026-12-12, beslut Magnus).** 3D-presentation av PlantPulse Kvist 1.2, en självbärande HTML-fil (~7,6 MB, ljud och three.js inbäddat) i `plantpulse/index.html`. Inte länkad från pusslet. Author-taggen är `Arbixit` eftersom repot är publikt.
 - **Pusslet följer dashboarden (sedan 2026-11-15).** App-listan i
   `index.html` är inte längre hårdkodad utan genereras av
   `scripts/build-apps.mjs`:
