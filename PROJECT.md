@@ -13,7 +13,7 @@ och behörighetsavtalet samt mandatmodell v1 (godkänd 2026-07-20).
 
 ## Läge just nu
 
-- **Fristående undersida `/plantpulse/` (2026-12-12, beslut Magnus).** PlantPulse Experience v2 (2026-12-13: flygtur, showroom, produkt i 3D, 90 dagar), en självbärande HTML-fil (~15 MB, ljud och three.js inbäddat; ersätter Kvist 1.2) i `plantpulse/index.html`. Inte länkad från pusslet. Author-taggen är `Arbixit` eftersom repot är publikt.
+- **Fristående undersida `/plantpulse/` (2026-12-12, beslut Magnus).** PlantPulse Experience v4 (2026-12-13: flygtur, showroom, produkt i 3D, 90 dagar, The Reveal, The Assembly), en självbärande HTML-fil (~14 MB, ljud och three.js inbäddat; ersätter Kvist 1.2) i `plantpulse/index.html`. Inte länkad från pusslet. Author-taggen är `Arbixit` eftersom repot är publikt.
 - **Pusslet följer dashboarden (sedan 2026-11-15).** App-listan i
   `index.html` är inte längre hårdkodad utan genereras av
   `scripts/build-apps.mjs`:
