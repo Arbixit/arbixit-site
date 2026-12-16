@@ -33,6 +33,14 @@ function refresh(){
   if(n!==request)return
   let code=en?en.translate(html):html
   code=code.replace('selectPart(-1);goto(3);','selectPart(-1);goto('+[3,0,1,2,4,5][i]+');').replace('function goto(j){','function goto(j){ parent.postMessage({view:[1,2,3,0,4,5][j]},parent.location.origin);')
+  // Show a way back if the embedded renderer cannot initialise.
+  frame.onload=()=>{
+   if(n!==request||frame.hidden)return
+   const doc=frame.contentDocument
+   if(!doc?.querySelector('#nav')||doc.querySelector('#nav .active'))return
+   frame.hidden=true;msg.hidden=false
+   msg.textContent=tr('3D-vyn kunde inte starta. Prova en webbläsare med WebGL eller gå tillbaka till filmen.','The 3D view could not start. Try a browser with WebGL or return to the film.')
+  }
   msg.hidden=true;frame.hidden=false;frame.srcdoc=code
  }).catch(()=>{source=null;if(n===request)msg.textContent=tr('Vyn kunde inte laddas. Försök igen.','Could not load this view. Please try again.')})
 }
